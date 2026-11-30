@@ -40,3 +40,6 @@
 [submodule "apps/camera"]
 	path = apps/camera
 	url = ../kode-app-camera.git
+[submodule "apps/webcam"]
+	path = apps/webcam
+	url = ../kode-app-webcam.git
