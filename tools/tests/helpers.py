@@ -17,7 +17,7 @@ sys.path.insert(0, str(TOOLS))
 from kcheck.core import Context  # noqa: E402
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
-KODEOS_TOOLS = Path(os.environ.get("KODEOS_TOOLS", TOOLS.parents[1] / "KodeOs" / "tools"))
+KODEOS_TOOLS = Path(os.environ.get("KODEOS_TOOLS", TOOLS.parents[1] / "KodeOS" / "tools"))
 
 
 def write_png(path, w, h):
